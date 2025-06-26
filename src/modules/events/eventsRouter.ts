@@ -25,7 +25,6 @@ eventsRouter.post(
   upload.single('img'),
   (req, res, next) => {
     try {
-      // Если eventDate передан строкой — парсим
       if (typeof req.body.eventDate === 'string') {
         try {
           req.body.eventDate = JSON.parse(req.body.eventDate);
@@ -34,7 +33,6 @@ eventsRouter.post(
         }
       }
 
-      // Если tags передан строкой — парсим
       if (typeof req.body.tags === 'string') {
         try {
           req.body.tags = JSON.parse(req.body.tags);

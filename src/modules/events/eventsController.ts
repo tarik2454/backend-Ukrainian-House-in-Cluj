@@ -12,8 +12,6 @@ interface RequestWithParams extends Request {
   };
 }
 
-// const postersEventsPath = path.resolve('public', 'postersEvents');
-
 const getAll = async (req: Request, res: Response): Promise<void> => {
   const page = Number(req.query.page) || 1;
   const limit = Number(req.query.limit) || 10;

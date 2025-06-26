@@ -31,7 +31,6 @@ const userSchema = new Schema(
     verificationCode: {
       type: String,
     },
-
     // role: {
     //   type: String,
     //   enum: ['user', 'admin'],
