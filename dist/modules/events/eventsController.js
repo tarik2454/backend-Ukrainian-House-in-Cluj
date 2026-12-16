@@ -8,7 +8,6 @@ const Event_1 = require("./Event");
 const HttpError_1 = require("../../helpers/HttpError");
 const cloudinary_1 = require("../../helpers/cloudinary");
 const ctrlWrapper_1 = require("../../decorators/ctrlWrapper");
-// const postersEventsPath = path.resolve('public', 'postersEvents');
 const getAll = async (req, res) => {
     const page = Number(req.query.page) || 1;
     const limit = Number(req.query.limit) || 10;

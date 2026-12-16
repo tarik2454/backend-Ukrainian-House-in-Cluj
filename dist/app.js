@@ -6,7 +6,6 @@ Object.defineProperty(exports, "__esModule", { value: true });
 const express_1 = __importDefault(require("express"));
 const morgan_1 = __importDefault(require("morgan"));
 const cors_1 = __importDefault(require("cors"));
-require("dotenv/config");
 const authRouter_1 = require("./modules/auth/authRouter");
 const eventsRouter_1 = require("./modules/events/eventsRouter");
 const newsRouter_1 = require("./modules/news/newsRouter");

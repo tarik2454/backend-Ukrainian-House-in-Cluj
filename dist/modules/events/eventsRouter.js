@@ -19,7 +19,6 @@ eventsRouter.get('/', eventsController_1.default.getAll);
 eventsRouter.get('/:id', isValidId_1.isValidId, eventsController_1.default.getById);
 eventsRouter.post('/', authenticate_1.authenticate, upload_1.upload.single('img'), (req, res, next) => {
     try {
-        // Если eventDate передан строкой — парсим
         if (typeof req.body.eventDate === 'string') {
             try {
                 req.body.eventDate = JSON.parse(req.body.eventDate);
@@ -28,7 +27,6 @@ eventsRouter.post('/', authenticate_1.authenticate, upload_1.upload.single('img'
                 return next((0, HttpError_1.HttpError)(400, 'Invalid JSON format in eventDate'));
             }
         }
-        // Если tags передан строкой — парсим
         if (typeof req.body.tags === 'string') {
             try {
                 req.body.tags = JSON.parse(req.body.tags);
